@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Informatika School Mandara</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/logoism.png" />
+    <!-- Google fonts-->
+    <link
+      href="https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="css/styles.css" rel="stylesheet" />
+    <style>
+      /* Custom styles untuk carousel */
+      .intro-carousel {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .carousel-item {
+        height: 400px;
+      }
+
+      .carousel-item img {
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+      }
+
+      .carousel-control-prev,
+      .carousel-control-next {
+        width: 40px;
+        height: 40px;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 50%;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .carousel-control-prev {
+        left: 15px;
+      }
+
+      .carousel-control-next {
+        right: 15px;
+      }
+
+      .carousel-indicators {
+        bottom: 15px;
+      }
+
+      .carousel-indicators button {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin: 0 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Logo di pojok kiri atas -->
+    <div class="logo-container logo-left">
+      <img src="assets/img/logoism.png" alt="Logo Kiri" class="logo" />
+    </div>
+
+    <!-- Logo di pojok kanan atas -->
+    <div class="logo-container logo-right">
+      <img src="assets/img/logosmkn6.png" alt="Logo Kanan" class="logo" />
+    </div>
+
+    <header>
+      <h1 class="site-heading text-center text-faded d-none d-lg-block">
+        <span class="site-heading-upper text-primary mb-3"
+          >INFORMATIKA SCHOOL MANDARA</span
+        >
+        <span class="site-heading-lower">TEACHING FACTORY</span>
+      </h1>
+    </header>
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark py-lg-4" id="mainNav">
+      <div class="container">
+        <a
+          class="navbar-brand text-uppercase fw-bold d-lg-none"
+          href="index.html"
+          >Start Bootstrap</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="index.html">Home</a>
+            </li>
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="about.html">Profil</a>
+            </li>
+            <li class="nav-item px-lg-4 dropdown">
+              <a
+                class="nav-link text-uppercase dropdown-toggle"
+                href="products.html"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Products
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li>
+                  <a class="dropdown-item" href="products.html#dkv"
+                    >Jurusan DKV</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html#rpl"
+                    >Jurusan RPL</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html#tkj"
+                    >Jurusan TKJ</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="store.html">Gallery</a>
+            </li>
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="page-section clearfix">
+      <div class="container">
+        <div class="intro">
+          <!-- Carousel untuk 3 foto (menggantikan single image) -->
+          <div class="intro-carousel intro-img img-fluid mb-3 mb-lg-0 rounded">
+            <div
+              id="workshopCarousel"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <!-- Indicators -->
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#workshopCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#workshopCarousel"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#workshopCarousel"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3"
+                ></button>
+              </div>
+
+              <!-- Slides -->
+              <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                  <img
+                    src="assets/img/slide1.jpg"
+                    class="d-block w-100"
+                    alt="Workshop Activity 1"
+                  />
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                  <img
+                    src="assets/img/slide2.jpg"
+                    class="d-block w-100"
+                    alt="Workshop Activity 2"
+                  />
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                  <img
+                    src="assets/img/workshop.jpeg"
+                    class="d-block w-100"
+                    alt="Workshop Activity 3"
+                  />
+                </div>
+              </div>
+
+              <!-- Controls -->
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#workshopCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#workshopCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="intro-text left-0 text-center bg-faded p-5 rounded">
+            <h2 class="section-heading mb-4">
+              <span class="section-heading-upper"
+                >INFOMARTIKA SCHOOL MANDARA</span
+              >
+              <span class="section-heading-lower">TEACHING FACTORY</span>
+            </h2>
+            <p class="mb-3">
+              Di sini, siswa DKV, RPL, dan TKJ berkolaborasi layaknya di
+              industri sesungguhnya. Mereka tidak hanya belajar—mereka
+              menghasilkan. Mulai dari brand identity, aplikasi custom, hingga
+              jaringan pendukungnya, semua tercipta dalam satu ekosistem.
+            </p>
+            <div class="intro-button mx-auto">
+              <a class="btn btn-primary btn-xl" href="#!">Visit Us Today!</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="page-section cta">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-9 mx-auto">
+            <div class="cta-inner bg-faded text-center rounded">
+              <h2 class="section-heading mb-4">
+                <span class="section-heading-upper">WHAT IS</span>
+                <span class="section-heading-lower">teaching factory?</span>
+              </h2>
+              <p class="mb-0">
+                Teaching Factory adalah model pembelajaran berbasis
+                produksi/penyediaan jasa yang menyelaraskan kurikulum sekolah
+                dengan proses dan standar industri nyata. Dalam model ini,
+                sekolah berfungsi sebagai "pabrik" atau "perusahaan" mini tempat
+                siswa menghasilkan produk atau jasa yang sesuai dengan kebutuhan
+                pasar, di bawah bimbingan guru dan profesional industri.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer text-faded text-center py-5">
+      <div class="container">
+        <p class="m-0 small">Copyright &copy;informatika school mandara 2025</p>
+      </div>
+    </footer>
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Informatika School Mandara</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/logoism.png" />
+    <!-- Google fonts-->
+    <link
+      href="https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="css/styles.css" rel="stylesheet" />
+    <style>
+      .product-hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("assets/img/products-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        padding: 100px 0;
+        color: white;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .product-filter {
+        margin-bottom: 30px;
+      }
+
+      .product-card {
+        border: none;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+        margin-bottom: 30px;
+        height: 100%;
+      }
+
+      .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .product-img {
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .product-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        font-size: 0.8rem;
+      }
+
+      .product-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        color: #007bff;
+      }
+
+      .btn-filter {
+        border-radius: 30px;
+        margin: 5px;
+        transition: all 0.3s;
+      }
+
+      .btn-filter.active {
+        transform: scale(1.05);
+      }
+
+      .product-description {
+        color: #6c757d;
+        font-size: 0.9rem;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Logo di pojok kiri atas -->
+    <div class="logo-container logo-left">
+      <img src="assets/img/logoism.png" alt="Logo Kiri" class="logo" />
+    </div>
+
+    <!-- Logo di pojok kanan atas -->
+    <div class="logo-container logo-right">
+      <img src="assets/img/logosmkn6.png" alt="Logo Kanan" class="logo" />
+    </div>
+
+    <header>
+      <h1 class="site-heading text-center text-faded d-none d-lg-block">
+        <span class="site-heading-upper text-primary mb-3"
+          >INFORMATIKA SCHOOL MANDARA</span
+        >
+        <span class="site-heading-lower">TEACHING FACTORY</span>
+      </h1>
+    </header>
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark py-lg-4" id="mainNav">
+      <div class="container">
+        <a
+          class="navbar-brand text-uppercase fw-bold d-lg-none"
+          href="index.html"
+          >Informatika Mandara</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="index.html">Home</a>
+            </li>
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="about.html">Profil</a>
+            </li>
+            <li class="nav-item px-lg-4 dropdown">
+              <a
+                class="nav-link text-uppercase dropdown-toggle active"
+                href="products.html"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Products
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li>
+                  <a class="dropdown-item" href="products.html#dkv"
+                    >Jurusan DKV</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html#rpl"
+                    >Jurusan RPL</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="products.html#tkj"
+                    >Jurusan TKJ</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="store.html">Gallery</a>
+            </li>
+            <li class="nav-item px-lg-4">
+              <a class="nav-link text-uppercase" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Products Hero Section -->
+    <section class="product-hero">
+      <div class="container">
+        <h1 class="display-4 mb-4">Our Products & Services</h1>
+        <p class="lead">
+          Solusi digital inovatif dari bengkel praktik siswa kami
+        </p>
+      </div>
+    </section>
+
+    <!-- Products Filter -->
+    <section class="container product-filter text-center">
+      <h3 class="mb-4">Filter by Department</h3>
+      <div class="d-flex flex-wrap justify-content-center">
+        <button
+          class="btn btn-outline-primary btn-filter active"
+          data-filter="all"
+        >
+          <i class="fas fa-th-large me-2"></i>All Products
+        </button>
+        <button class="btn btn-outline-success btn-filter" data-filter="dkv">
+          <i class="fas fa-paint-brush me-2"></i>DKV
+        </button>
+        <button class="btn btn-outline-primary btn-filter" data-filter="rpl">
+          <i class="fas fa-code me-2"></i>RPL
+        </button>
+        <button class="btn btn-outline-warning btn-filter" data-filter="tkj">
+          <i class="fas fa-network-wired me-2"></i>TKJ
+        </button>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="container mb-5">
+      <div class="row" id="products-container">
+        <!-- DKV Product 1 -->
+        <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="dkv">
+          <div class="card product-card h-100">
+            <div class="position-relative">
+              <img
+                src="assets/img/foto1.jpg"
+                class="card-img-top product-img"
+                alt="Media Pembelajaran"
+              />
+              <span class="badge bg-success product-badge">DKV</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="text-center">
+                <i class="fas fa-chalkboard-teacher product-icon"></i>
+              </div>
+              <h5 class="card-title text-center">Media Pembelajaran Digital</h5>
+              <p class="product-description">
+                Konten pembelajaran interaktif dan menarik yang meningkatkan
+                engagement siswa dengan kombinasi desain visual dan teknologi.
+              </p>
+              <div class="mt-auto">
+                <a
+                  href="https://wa.me/6281312236585?text=Halo,%20saya%20mau%20order%20jasa%20media"
+                  class="btn btn-success w-100"
+                >
+                  <i class="fab fa-whatsapp me-2"></i>Order Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RPL Product 1 -->
+        <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="rpl">
+          <div class="card product-card h-100">
+            <div class="position-relative">
+              <img
+                src="assets/img/foto2.jpg"
+                class="card-img-top product-img"
+                alt="Website Development"
+              />
+              <span class="badge bg-primary product-badge">RPL</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="text-center">
+                <i class="fas fa-laptop-code product-icon"></i>
+              </div>
+              <h5 class="card-title text-center">Website Development</h5>
+              <p class="product-description">
+                Website responsif dan modern untuk bisnis Anda, dikembangkan
+                dengan teknologi terkini dan fokus pada user experience.
+              </p>
+              <div class="mt-auto">
+                <a
+                  href="https://wa.me/6281312236585?text=Halo,%20saya%20mau%20order%20jasa%20website"
+                  class="btn btn-primary w-100"
+                >
+                  <i class="fab fa-whatsapp me-2"></i>Order Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RPL Product 2 -->
+        <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="rpl">
+          <div class="card product-card h-100">
+            <div class="position-relative">
+              <img
+                src="assets/img/foto1.jpg"
+                class="card-img-top product-img"
+                alt="Mobile App Development"
+              />
+              <span class="badge bg-primary product-badge">RPL</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="text-center">
+                <i class="fas fa-mobile-alt product-icon"></i>
+              </div>
+              <h5 class="card-title text-center">Mobile App Development</h5>
+              <p class="product-description">
+                Aplikasi mobile custom untuk Android dan iOS yang membantu
+                bisnis Anda menjangkau pelanggan di mana saja.
+              </p>
+              <div class="mt-auto">
+                <a
+                  href="https://wa.me/6285823702096?text=Halo,%20saya%20mau%20order%20jasa%20aplikasi%20mobile"
+                  class="btn btn-primary w-100"
+                >
+                  <i class="fab fa-whatsapp me-2"></i>Order Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TKJ Product 1 -->
+        <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="tkj">
+          <div class="card product-card h-100">
+            <div class="position-relative">
+              <img
+                src="assets/img/foto3.jpg"
+                class="card-img-top product-img"
+                alt="Jaringan Komputer"
+              />
+              <span class="badge bg-warning product-badge">TKJ</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="text-center">
+                <i class="fas fa-network-wired product-icon"></i>
+              </div>
+              <h5 class="card-title text-center">
+                Jaringan Komputer & Keamanan
+              </h5>
+              <p class="product-description">
+                Solusi lengkap untuk instalasi, konfigurasi, dan pengamanan
+                jaringan komputer dengan standar industri.
+              </p>
+              <div class="mt-auto">
+                <a
+                  href="https://wa.me/6285823702096?text=Halo,%20saya%20mau%20order%20jasa%20jaringan"
+                  class="btn btn-warning w-100"
+                >
+                  <i class="fab fa-whatsapp me-2"></i>Order Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DKV Product 2 -->
+        <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="dkv">
+          <div class="card product-card h-100">
+            <div class="position-relative">
+              <img
+                src="assets/img/foto1.jpg"
+                class="card-img-top product-img"
+                alt="Desain Grafis"
+              />
+              <span class="badge bg-success product-badge">DKV</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="text-center">
+                <i class="fas fa-palette product-icon"></i>
+              </div>
+              <h5 class="card-title text-center">Desain Grafis & Branding</h5>
+              <p class="product-description">
+                Layanan desain grafis profesional untuk logo, brosur, dan materi
+                pemasaran lainnya yang memperkuat identitas merek Anda.
+              </p>
+              <div class="mt-auto">
+                <a
+                  href="https://wa.me/6281312236585?text=Halo,%20saya%20mau%20order%20jasa%20desain%20grafis"
+                  class="btn btn-success w-100"
+                >
+                  <i class="fab fa-whatsapp me-2"></i>Order Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TKJ Product 2 -->
+        <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="tkj">
+          <div class="card product-card h-100">
+            <div class="position-relative">
+              <img
+                src="assets/img/foto3.jpg"
+                class="card-img-top product-img"
+                alt="Maintenance Komputer"
+              />
+              <span class="badge bg-warning product-badge">TKJ</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="text-center">
+                <i class="fas fa-tools product-icon"></i>
+              </div>
+              <h5 class="card-title text-center">Maintenance & Repair</h5>
+              <p class="product-description">
+                Layanan perbaikan dan perawatan komputer, laptop, dan perangkat
+                IT lainnya untuk menjaga performa optimal.
+              </p>
+              <div class="mt-auto">
+                <a
+                  href="https://wa.me/6285823702096?text=Halo,%20saya%20mau%20order%20jasa%20maintenance"
+                  class="btn btn-warning w-100"
+                >
+                  <i class="fab fa-whatsapp me-2"></i>Order Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer text-faded text-center py-5">
+      <div class="container">
+        <p class="m-0 small">
+          Copyright &copy; Informatika School Mandara 2025
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+
+    <script>
+      // Filter functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".btn-filter");
+        const productItems = document.querySelectorAll(".product-item");
+
+        filterButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            // Remove active class from all buttons
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+            // Add active class to clicked button
+            this.classList.add("active");
+
+            const filterValue = this.getAttribute("data-filter");
+
+            productItems.forEach((item) => {
+              if (
+                filterValue === "all" ||
+                item.getAttribute("data-category") === filterValue
+              ) {
+                item.style.display = "block";
+              } else {
+                item.style.display = "none";
+              }
+            });
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
